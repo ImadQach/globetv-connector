@@ -25,7 +25,7 @@
     "description": "Countries whose streams should be blocked",
     "countries": [
       {
-        "country_code": "DZ",
+        "country_code": "XX",
         "reason": "testing_block_functionality",
         "banned_date": "2025-01-01"
       }
