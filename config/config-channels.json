@@ -1,0 +1,145 @@
+{
+  "version": "1.0",
+  "lastUpdated": "2025-01-01T00:00:00Z",
+  "description": "Central configuration for TV channel management",
+  
+  "global_settings": {
+    "default_quality": "720p",
+    "fallback_enabled": true,
+    "cache_duration": 3600
+  },
+  
+  "banned_channels": {
+    "description": "Channels that should be completely blocked/hidden",
+    "channels": [
+      {
+        "tvg_id": "2M.ma@SD",
+        "reason": "testing_blocked_channels",
+        "banned_date": "2025-01-01",
+        "applies_to_countries": ["MA"]
+      },
+      {
+        "tvg_id": "AlMaghribia.ma@SD",
+        "reason": "testing_blocked_channels",
+        "banned_date": "2025-01-01",
+        "applies_to_countries": ["MA"]
+      },
+      {
+        "tvg_id": "ChadaTV.ma",
+        "reason": "testing_blocked_channels",
+        "banned_date": "2025-01-01",
+        "applies_to_countries": ["MA"]
+      }
+    ]
+  },
+  
+  "banned_countries": {
+    "description": "Countries whose streams should be blocked",
+    "countries": [
+      {
+        "country_code": "DZ",
+        "reason": "testing_block_functionality",
+        "banned_date": "2025-01-01"
+      }
+    ]
+  },
+  
+  "new_channels": {
+    "description": "Additional channels not in IPTV-org but should be included",
+    "channels": [
+      {
+        "tvg_id": "Custom.channel",
+        "name": "Custom Channel Name",
+        "country_code": "US",
+        "category": "entertainment",
+        "logo": "https://example.com/logo.png",
+        "stream_url": "https://example.com/stream.m3u8",
+        "quality": "1080p",
+        "added_date": "2025-01-01",
+        "verified": true
+      }
+    ]
+  },
+  
+  "channel_overrides": {
+    "description": "Override specific channel properties from IPTV-org",
+    "channels": [
+      {
+        "tvg_id": "CNN.us",
+        "overrides": {
+          "name": "CNN International",
+          "category": "news",
+          "logo": "https://custom-logo.com/cnn.png",
+          "stream_url": "https://alternative-stream.com/cnn.m3u8"
+        }
+      }
+    ]
+  },
+  
+  "country_mappings": {
+    "description": "Map unknown country codes to known ones or categories",
+    "mappings": [
+      {
+        "source_code": "unknown_code",
+        "target_type": "country",
+        "target_value": "US",
+        "reason": "Provider specific channels"
+      },
+      {
+        "source_code": "global",
+        "target_type": "category", 
+        "target_value": "international",
+        "reason": "International channels"
+      }
+    ]
+  },
+  
+  "quality_preferences": {
+    "description": "Preferred quality settings per country/channel",
+    "preferences": [
+      {
+        "country_code": "US",
+        "preferred_quality": "1080p",
+        "fallback_quality": "720p"
+      }
+    ]
+  },
+  
+  "categories": {
+    "description": "Custom category definitions",
+    "definitions": [
+      {
+        "id": "news",
+        "name": "News & Information",
+        "icon": "📰",
+        "priority": 1
+      },
+      {
+        "id": "sports", 
+        "name": "Sports",
+        "icon": "⚽",
+        "priority": 2
+      },
+      {
+        "id": "entertainment",
+        "name": "Entertainment",
+        "icon": "🎭",
+        "priority": 3
+      }
+    ]
+  },
+  
+  "regional_settings": {
+    "description": "Region-specific configurations",
+    "regions": [
+      {
+        "region": "europe",
+        "countries": ["FR", "DE", "IT", "ES"],
+        "settings": {
+          "preferred_language": "en",
+          "time_zone": "CET"
+        }
+      }
+    ]
+  }
+}
