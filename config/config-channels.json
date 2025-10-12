@@ -13,19 +13,7 @@
     "description": "Channels that should be completely blocked/hidden",
     "channels": [
       {
-        "tvg_id": "2M.ma@SD",
-        "reason": "testing_blocked_channels",
-        "banned_date": "2025-01-01",
-        "applies_to_countries": ["MA"]
-      },
-      {
         "tvg_id": "AlMaghribia.ma@SD",
-        "reason": "testing_blocked_channels",
-        "banned_date": "2025-01-01",
-        "applies_to_countries": ["MA"]
-      },
-      {
-        "tvg_id": "ChadaTV.ma",
         "reason": "testing_blocked_channels",
         "banned_date": "2025-01-01",
         "applies_to_countries": ["MA"]
